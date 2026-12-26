@@ -1,4 +1,6 @@
-import Marquee from "react-fast-marquee";
+import MarqueeImport from "react-fast-marquee";
+
+const Marquee = MarqueeImport?.default ?? MarqueeImport;
 
 export default function MarqueeComponent() {
   return (

@@ -1,5 +1,5 @@
 import { combineReducers } from "redux";
-import createWebStorage from "redux-persist/lib/storage/createWebStorage";
+import createWebStorage from "redux-persist/es/storage/createWebStorage";
 import authReducer from "./authSlice.js";
 import { baseApi } from "./axiosBaseQuery";
 
